@@ -1397,7 +1397,11 @@
   "poster": "vid/heimleuchten_poster.jpg",
   "inst": {
    "src": "img/heimleuchten/inst.jpg"
-  }
+  },
+  "watch": [
+   "https://www.youtube.com/watch?v=79TumgV45pA",
+   "watch on youtube"
+  ]
  },
  "IVERIA [wip]": {
   "t": "iveria",
