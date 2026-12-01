@@ -24,6 +24,10 @@
   ],
   "ghost": "Maria Kodama\n\nSehr geehrte Frau Kodama!\n\n{ow:N|M}ein Name ist Max Soroka. Ich wurde am 26. August 1983 geboren.\n\nDer 25. August 1983 war der *letzte* Tag dieser Welt, an dem ich noch nicht ~~hier war~~ selbst hier weilen durfte. Gab es diesen Tag überhaupt? Oder beginnt und endet die Welt mit dem eigenen Erscheinen und *Verschwinden*?\n\nEin alter Freund hat ~~sich selbst~~ den Borges gespielt. Er sagte: Nein, ich will den Borges spielen!\n\nIch habe mich bis heute nicht getraut, um Entschuldigung zu bitten.\n\nEin Hotel mit unendlich vielen Zimmern, restlos ausgebucht. Doch mit einem Mal erscheint ein weiterer Gast.{p} Was also tun?\n\nMit freundlichen Grüßen,\n*Max* ~~Soroka~~ Saroka",
   "th": "_t.jpg",
+  "watch": [
+   "https://www.youtube.com/watch?v=Ld12yMmJzLs",
+   "watch the film"
+  ],
   "ext": [
    "hotel-hilbert-text.html",
    "what was probably said in room 19"
@@ -211,7 +215,11 @@
   ],
   "drift": "Qualm: smoke, and a doubt that does not go away. What is left of the fire lies in the thing that was meant to put it out.",
   "drift2": "On Helgoland they say that when someone drowns, something black climbs out of the sea and rolls up the stairs of the house. Det bisterk Ding lag auf dem Weg.",
-  "dmode": "diag"
+  "dmode": "diag",
+  "watch": [
+   "https://vimeo.com/351031212",
+   "watch the film"
+  ]
  },
  "BUBBLE_BOY": {
   "t": "bubble_boy",
@@ -717,7 +725,11 @@
    ],
    "rad": 0.0364
   },
-  "bnote": "img/bubble_boy/note.png"
+  "bnote": "img/bubble_boy/note.png",
+  "watch": [
+   "https://vimeo.com/351332485",
+   "watch the film"
+  ]
  },
  "INSANE_IN_THE_BRANE": {
   "t": "insane_in_the_brane",
@@ -1036,6 +1048,10 @@
     "img/insane/h_manovich",
     "Lev Manovich"
    ]
+  ],
+  "watch": [
+   "https://vimeo.com/473037882",
+   "watch the preview"
   ]
  },
  "SULETHI": {
@@ -1078,7 +1094,6 @@
     1441
    ]
   ],
-  "link": "https://www.youtube.com/watch?v=qCo8Xo-4svE",
   "th": "_t.jpg",
   "inst": {
    "src": "img/sulethi/inst.jpg",
@@ -1086,7 +1101,11 @@
   },
   "cr": "shot and made by: Max Sarokka\nplaces: Tusheti and Khevsureti, Georgia,|September and October 2014\nvideo snippets: Sebastian Kökow, Resopapa\nmusic: loe.loe.",
   "drift": "On the way to the afterlife the soul has to cross a thin hair bridge over boiling pitch.",
-  "drift2": "There is no direct way back from the land of souls."
+  "drift2": "There is no direct way back from the land of souls.",
+  "watch": [
+   "https://www.youtube.com/watch?v=qCo8Xo-4svE",
+   "watch the film"
+  ]
  },
  "KŘIŽERKI": {
   "t": "křižerki",
@@ -1413,7 +1432,11 @@
   "t": "frieder nake",
   "s": "conversation · ∞ · 2020",
   "b": "He drew with a machine before most people had seen one. In the conversation he speaks about the clumsiness of human beings, their Tapsigkeit: a creature that stumbles, and for that reason finds things it was not looking for.\n\nThe machine does not stumble. It does exactly what it was told, and precisely because of that its drawings sometimes look more surprised than the people who wrote the code.\n\nThe conversation took place at a distance, through a screen, in a year when everyone was learning to speak to faces made of light.",
-  "plot": true
+  "plot": true,
+  "watch": [
+   "https://www.youtube.com/watch?v=7g78e_P9RMY",
+   "watch the conversation"
+  ]
  },
  "JANINA_LOH": {
   "t": "janina loh",
