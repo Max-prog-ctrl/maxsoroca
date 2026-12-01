@@ -12,7 +12,7 @@ def dots(items):
 
 sections = {
     "pictures": ["HOTEL_HILBERT", "FAG_BUTTS_IN_THE_FIRE_BUCKET", "BUBBLE_BOY", "INSANE_IN_THE_BRANE",
-                 "SULETHI", "KŘIŽERKI", "INSULARITY", "CHAPÜLÉE", "IVERIA [wip]",
+                 "SULETHI", "KŘIŽERKI", "INSULARITY", "CHAPÜLÉE", "HEIMLEUCHTEN", "IVERIA [wip]",
                  "RETIRER_D'EN_BAS_DE_L'EAU [wip]", "CHOPPER 2+1 [wip]", "ANITA [wip]",
                  "THE_OBSERVER_EFFECT [wip]", "DJINNOLOGY [wip]", "AZDAJA [wip]"],
     "talks": ["FRIEDER_NAKE", "JANINA_LOH", "TORSTEN_ENSSLIN", "ZOE_HATZIYANNAKI",

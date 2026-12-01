@@ -1384,6 +1384,17 @@
    "cls": "crt"
   }
  },
+ "HEIMLEUCHTEN": {
+  "t": "heimleuchten",
+  "s": "fiery, hollow men · short · 2026 · Enczenperg, Upper Palatinate",
+  "cr": "made by: {ghost}\nsubtitles: English",
+  "b": "Some mountains do not keep their names. This one has been Manczenperg, Anczenperg, Enczenperg, and none of them held. Only its summit was ever fire; the rest is sand, and in the sand green grains of olivine that a hand can still pick up, twenty million years after something rose from below and got stuck.\n\nUnder it lie the roots of an older range. Some say it stood as high as the Himalaya, others that this is only a story. A few villages away men drilled nine kilometres down, until the stone gave way at 265 degrees and salt water full of gas came up out of the cracks.\n\nThere was a quarry on the mountain. Its stones sit in walls now that do not know where they came from. People in the Upper Palatinate told of fiery men, human from the front and hollow from behind, black bodies, burning eyes, sometimes huge and sometimes very small. Give them an odd number of coins and they have to light you home.\n\nThe pits in the forest are empty. Down below the road runs and does not stop. Underneath it is warm. In this version the voice speaks backwards, as if it were already on its way back.",
+  "vid": "vid/heimleuchten.mp4",
+  "poster": "vid/heimleuchten_poster.jpg",
+  "inst": {
+   "src": "img/heimleuchten/inst.jpg"
+  }
+ },
  "IVERIA [wip]": {
   "t": "iveria",
   "s": "documentary · in progress · Tbilisi",
