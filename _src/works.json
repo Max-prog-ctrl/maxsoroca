@@ -1382,7 +1382,11 @@
   "inst": {
    "src": "img/chapulee/inst.jpg",
    "cls": "crt"
-  }
+  },
+  "watch": [
+   "https://www.youtube.com/watch?v=0Syy5z_-Bu0",
+   "watch the film"
+  ]
  },
  "HEIMLEUCHTEN": {
   "t": "heimleuchten",
