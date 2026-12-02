@@ -736,20 +736,6 @@
   "s": "auf der suche nach der realität · on the quest for reality · 2020",
   "cr": "direction: Max Soroka & Martin Ziesche;|Luisa Hänsel, Maria Kirillova|& insane in the brane\nidea: Max Soroka\nconcept: Max Soroca, Martin Ziesche,|Luisa Hänsel & insane in the brane\nnarrator: Alexia Materne\nwith: Rosa Menkman, Horst Zuse,|Raúl Rojas González, Olaf Müller,|Karlheinz Steinmüller, Christian Uhle,|Christian Ihle, Michael Nahm,|Rudolf von Bitter Rucker,|Brian Reffin Smith, Sheikh Eşref Efendi,|Marie-Eve Levasseur, Svenja Anhut,|Stephan Günzel, Lev Manovich\nspecial guests: Helena Hauff, Dietrich Kuhlbrodt,|Dustin Leitol, Sylvia Wetzel,|Späti am Schlesi\ncamera: Łukasz Dawidowicz, Martin Ziesche,|Max Soroka, Maria Kirillova,|Franziska Kuttler, Constanze Kaul,|Franzi Sophie Schmid, Guido Mücke\nediting: Martin Ziesche, Max Soroka,|Luisa Hänsel, Maria Kirillova,|Magdo Chuchracka\nsound: Martin Ziesche (mix), Max Soroka,|Łukasz Dawidowicz, Constanze Kaul\nmusic: silverdrone, hug fleisch, 4-D Traveller,|Orson Hentschel, Isabella Ellington,|Helena Hauff, Julian Heidenreich,|gischt, cyboy, mayhap und adventure,|die realität\nfootage: Rosa Menkman, Marie-Eve Levasseur\nproduction: diy, without any money,|with master's students at TU Berlin",
   "b": "A woman called Alexia was sent out to find out whether the world is real. She woke in a cave and could not tell whether she was in it or only its shadow. From there she climbed into the light of the Allgäu, to Hinterstein, where Konrad Zuse lived after the war and began to suspect that space itself was calculating.\n\nHis son received her in front of a machine shaped like a gate. A philosopher sat in a red cinema by the Spree whose audience wore their eyes on the outside of their heads. A futurologist in Rauchfangswerder, at the very edge of Berlin, in a room full of books, counted the worlds nested inside other worlds and arrived at no last one. Two men called Christian, one letter apart, answered for each other, out on Karl-Marx-Straße and inside Paolo Pinkel. Rosa Menkman stood in the ruins of the blub, a bathing paradise left to the weeds, where the tiles still remember the swimmers. A parapsychologist from Freiburg appeared only on the screen of a laptop, and so did a writer of science fiction from California. A sheikh in a wicker chair said that all of them were shadows. Dietrich Kuhlbrodt took the steps of Blankenese down to the Elbe, the man at the Späti am Schlesi had his own theory, and in a greenhouse on Lützner Straße in Leipzig someone set the gravity of a world by hand.\n\nHalfway through, Olaf Müller looks up into a blue summer sky and finds a pixel there. He has no idea why.\n\nThe search ends in the anechoic chamber of the TU Berlin, which the film calls the dead room. Brian Reffin Smith, zombie-pataphysicist, holds a cybernetic séance there, dated in his own calendar to the fifteenth of Phalle. The room swallows every echo. Whether anything answered is not recorded.\n\nThe last words belong to Proust: reality forms itself only in memory.",
-  "img": [
-   "img/insane/01",
-   "img/insane/02",
-   "img/insane/03",
-   "img/insane/04",
-   "img/insane/05",
-   "img/insane/06",
-   "img/insane/07",
-   "img/insane/08",
-   "img/insane/09",
-   "img/insane/10",
-   "img/insane/11",
-   "img/insane/12"
-  ],
   "pixel": "Well, I do spot a pixel there.",
   "book": [
    "Where...am I? What's that all? Am I in a cave? Or am I just a shadow in a cave? And what am I? Am I even real? And if so, what is reality basically?",
@@ -1052,7 +1038,27 @@
   "watch": [
    "https://www.youtube.com/watch?v=8jwwfGx7oAM",
    "watch the film"
-  ]
+  ],
+  "img_old": [
+   "img/insane/01",
+   "img/insane/02",
+   "img/insane/03",
+   "img/insane/04",
+   "img/insane/05",
+   "img/insane/06",
+   "img/insane/07",
+   "img/insane/08",
+   "img/insane/09",
+   "img/insane/10",
+   "img/insane/11",
+   "img/insane/12"
+  ],
+  "mos": {
+   "src": "img/insane/mosaik.jpg",
+   "c": 16,
+   "r": 10,
+   "base": "img/insane/m/"
+  }
  },
  "SULETHI": {
   "t": "sulethi",
