@@ -22,7 +22,7 @@
    "img/hotel_hilbert/f15",
    "img/hotel_hilbert/f16"
   ],
-  "ghost": "Maria Kodama\n\nSehr geehrte Frau Kodama!\n\n{ow:N|M}ein Name ist Max Soroka. Ich wurde am 26. August 1983 geboren.\n\nDer 25. August 1983 war der *letzte* Tag dieser Welt, an dem ich noch nicht ~~hier war~~ selbst hier weilen durfte. Gab es diesen Tag überhaupt? Oder beginnt und endet die Welt mit dem eigenen Erscheinen und *Verschwinden*?\n\nEin alter Freund hat ~~sich selbst~~ den Borges gespielt. Er sagte: Nein, ich will den Borges spielen!\n\nIch habe mich bis heute nicht getraut, um Entschuldigung zu bitten.\n\nEin Hotel mit unendlich vielen Zimmern, restlos ausgebucht. Doch mit einem Mal erscheint ein weiterer Gast.{p} Was also tun?\n\nMit freundlichen Grüßen,\n*Max* ~~Soroka~~ Saroka",
+  "ghost": "Maria Kodama\n\nSehr geehrte Frau Kodama!\n\n{ow:N|M}ein Name ist Max Soroka. Ich wurde am {ow:2|3}{ow:6|8}. August ~~1983~~ geboren.\n\nDer 25. August 1983 war der *letzte* Tag dieser Welt, an dem ich noch nicht ~~hier war~~ selbst hier weilen durfte. Gab es diesen Tag überhaupt? Oder beginnt und endet die Welt mit dem eigenen Erscheinen und *Verschwinden*?\n\nEin alter Freund hat ~~sich selbst~~ den Borges gespielt. Er sagte: Nein, ich will den Borges spielen!\n\nIch habe mich bis heute nicht getraut, um Entschuldigung zu bitten.\n\nEin Hotel mit unendlich vielen Zimmern, restlos ausgebucht. Doch mit einem Mal erscheint ein weiterer Gast.{p} Was also tun?\n\nMit freundlichen Grüßen,\n*Max* ~~Soroka~~ Saroka",
   "th": "_t.jpg",
   "watch": [
    "https://www.youtube.com/watch?v=Ld12yMmJzLs",
