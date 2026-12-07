@@ -263,7 +263,7 @@ function routeGo(R){var sv=document.getElementById('rte');if(!sv)return;var NS='
  setTimeout(step,1600)}
 function bubWrap(){txt.style.maxWidth='';var m=txt.querySelector('.mos.bub');if(!m||innerWidth<1000)return;txt.style.maxWidth='none';var w=document.createElement('div'),l=document.createElement('div');w.className='bubrow';l.className='bubl';while(txt.firstChild&&txt.firstChild!==m)l.appendChild(txt.firstChild);txt.insertBefore(w,m);w.appendChild(l);w.appendChild(m)}
 function showBubble(ts){var my=++gG,bb=document.getElementById('bb'),bt=document.getElementById('bts'),P=[].slice.call(txt.querySelectorAll('p'));
- P.forEach(function(p){if(p._w)return;p._w=1;p.innerHTML=p.innerHTML.replace(/([A-Za-zÀ-ž']{4,})/g,'<span class="w">$1</span>')});
+ P.forEach(function(p){if(p._w)return;p._w=1;var tw=document.createTreeWalker(p,NodeFilter.SHOW_TEXT),N=[],n;while(n=tw.nextNode())if(!n.parentNode.closest('a'))N.push(n);N.forEach(function(n){var d=document.createElement('span');d.innerHTML=esc(n.nodeValue).replace(/([A-Za-zÀ-ž']{4,})/g,'<span class="w">$1</span>');while(d.firstChild)n.parentNode.insertBefore(d.firstChild,n);n.remove()})});
  var S=[].slice.call(txt.querySelectorAll('span.w')).sort(function(){return Math.random()-.5}).slice(0,7),k=0;
  (function u(){if(my!==gG)return;if(k<S.length){S[k++].classList.add('sq');setTimeout(u,R(500,1100))}else setTimeout(function(){S.forEach(function(s){s.classList.remove('sq')})},9000)})();
  var x=R(40,innerWidth*.3),y=innerHeight+40,t=0,popped=0;bb.style.display='block';bb.style.opacity=1;bb.style.transform='';
