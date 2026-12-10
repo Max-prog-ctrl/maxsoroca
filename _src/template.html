@@ -116,7 +116,7 @@ p.sk{transition:transform 9s ease-in,filter 9s ease-in,opacity 9s ease-in}p.sk.d
 #istv.on{display:flex;align-items:center;justify-content:center}
 #istt{margin:0;color:#cfcfcf;font:13px/1.7 "Courier New",Courier,monospace;white-space:pre;max-width:92vw;overflow:hidden}
 #istt .w{color:#fff}#istt .d{color:#555}
-</style>
+@media(min-width:821px){.inst.warp{aspect-ratio:auto;overflow:visible}.inst.warp>img:first-child{inset:auto;left:0;top:-6%;width:100%;height:104%;object-fit:fill;transform:perspective(1800px) rotateY(-9deg) skewY(-4deg) scale(.94);transform-origin:0 70%}}</style>
 </head>
 <body class="raw">
 <div id="home">
@@ -578,7 +578,7 @@ function decay(){var it=document.querySelectorAll('#home .it, #home a');if(!it.l
 function wake(){clearTimeout(idle);clearInterval(idle);if(decayed.length){decayed.forEach(function(el){if(!el._r&&el.dataset.o)el.textContent=el.dataset.o});decayed=[]}idle=setTimeout(function(){idle=setInterval(decay,1400)},60000)}
 ['mousemove','keydown','scroll','touchstart'].forEach(function(ev){addEventListener(ev,wake,{passive:true})});wake();
 
-(function(){var busy=0;function al(){var sl=document.getElementById('sl');if(sl&&sl.dataset.h!==location.hash)sl.style.display='none';var i=document.querySelector('.inst'),s=document.querySelector('.sec');if(!i)return;if(!s||innerWidth<=820){i.style.marginTop='';return}i.style.marginTop='0px';var w=i.parentNode,a=s.getBoundingClientRect().top,z=w.querySelector('.wt').getBoundingClientRect().bottom,r=i.getBoundingClientRect(),c=(a+z)/2-r.height*.42;i.style.marginTop=Math.round(Math.max(a,c)-r.top)+'px'}
+(function(){var busy=0;function al(){var sl=document.getElementById('sl');if(sl&&sl.dataset.h!==location.hash)sl.style.display='none';var i=document.querySelector('.inst'),s=document.querySelector('.sec');if(!i)return;if(!s||innerWidth<=820){i.style.marginTop='';i.style.height='';return}i.style.marginTop='0px';i.style.height='';if(i.classList.contains('warp')){var A=s.getBoundingClientRect().top,Z=i.parentNode.querySelector('.wt').getBoundingClientRect().bottom;i.style.height=Math.round(Z-A)+'px';i.style.marginTop=Math.round(A-i.getBoundingClientRect().top)+'px';return}var w=i.parentNode,a=s.getBoundingClientRect().top,z=w.querySelector('.wt').getBoundingClientRect().bottom,r=i.getBoundingClientRect(),c=(a+z)/2-r.height*.42;i.style.marginTop=Math.round(Math.max(a,c)-r.top)+'px'}
 function q(){if(busy)return;busy=1;requestAnimationFrame(function(){busy=0;al()})}
 new MutationObserver(q).observe(document.body,{childList:true,subtree:true});addEventListener('resize',q);addEventListener('hashchange',q);addEventListener('load',q)})();
 </script>

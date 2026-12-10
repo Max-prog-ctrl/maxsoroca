@@ -1104,6 +1104,7 @@
   "th": "_t.jpg",
   "inst": {
    "src": "img/sulethi/inst.jpg",
+   "cls": "warp",
    "bb": "img/sulethi/bb.png"
   },
   "cr": "shot and made by: Max Sarokka\nplaces: Tusheti and Khevsureti, Georgia,|September and October 2014\nvideo snippets: Sebastian Kökow, Resopapa\nmusic: loe.loe. (Leonie DRN)",
