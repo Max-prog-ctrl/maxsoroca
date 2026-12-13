@@ -1406,7 +1406,8 @@
   "vid": "vid/heimleuchten.mp4",
   "poster": "vid/heimleuchten_poster.jpg",
   "inst": {
-   "src": "img/heimleuchten/inst.jpg"
+   "src": "img/heimleuchten/inst.jpg",
+   "cls": "warp cov"
   },
   "watch": [
    "https://www.youtube.com/watch?v=79TumgV45pA",
