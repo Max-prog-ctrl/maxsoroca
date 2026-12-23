@@ -2870,7 +2870,22 @@
   "t": "azdaja",
   "s": "walks · work in progress",
   "azdaja": true,
-  "b": "Aždaja is the dragon of the South Slavic stories, a word that came west from the Persian aždahā. It has many heads, lives in lakes and caves, and demands what dragons demand.\n\nOne of them is said to live in Lake Skadar, the largest lake of the Balkans, half in Montenegro and half in Albania. The lake is shallow, a few metres for most of its width, but at the bottom there are springs, called eyes, that go down far below the level of the sea.\n\nAbove Shkodër stands the castle of Rozafa. Its walls fell down every night until the builders were told to wall up a woman alive. Rozafa agreed, on the condition that one breast, one hand, one eye and one foot stay free, so that she could feed her son, stroke him, watch him and rock his cradle. Water still runs down the stones of the gate, and people say it is her milk.\n\nSomeone walked along the shore, through Shirokë and around Shkodër, and did not see the dragon. That is how one knows it is there."
+  "b": "Aždaja is the dragon of the South Slavic stories, a word that came west from the Persian aždahā. It has many heads, lives in lakes and caves, and demands what dragons demand.\n\nOne of them is said to live in Lake Skadar, the largest lake of the Balkans, half in Montenegro and half in Albania. The lake is shallow, a few metres for most of its width, but at the bottom there are springs, called eyes, that go down far below the level of the sea.\n\nAbove Shkodër stands the castle of Rozafa. Its walls fell down every night until the builders were told to wall up a woman alive. Rozafa agreed, on the condition that one breast, one hand, one eye and one foot stay free, so that she could feed her son, stroke him, watch him and rock his cradle. Water still runs down the stones of the gate, and people say it is her milk.\n\nSomeone walked along the shore, through Shirokë and around Shkodër, and did not see the dragon. That is how one knows it is there.",
+  "img": [
+   "img/azdaja/01",
+   "img/azdaja/02",
+   "img/azdaja/03",
+   "img/azdaja/04",
+   "img/azdaja/05",
+   "img/azdaja/06",
+   "img/azdaja/07",
+   "img/azdaja/08"
+  ],
+  "th": "_t.jpg",
+  "inst": {
+   "src": "img/azdaja/lake.svg",
+   "cls": "nat"
+  }
  },
  "DJINNOLOGY": {
   "t": "djinnology",
