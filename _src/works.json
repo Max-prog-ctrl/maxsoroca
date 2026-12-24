@@ -1453,7 +1453,11 @@
   "watch": [
    "https://youtu.be/bZpEBCltYsY",
    "watch on youtube"
-  ]
+  ],
+  "inst": {
+   "src": "img/vila/walk.svg",
+   "cls": "nat map"
+  }
  },
  "IVERIA [wip]": {
   "t": "iveria",
