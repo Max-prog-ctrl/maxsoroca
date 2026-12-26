@@ -1506,16 +1506,18 @@
   "cr": "made by: {ghost}"
  },
  "FRIEDER_NAKE": {
+    "vis": "plotter",
   "t": "frieder nake",
   "s": "conversation · ∞ · 2020",
   "b": "He drew with a machine before most people had seen one. In the conversation he speaks about the clumsiness of human beings, their Tapsigkeit: a creature that stumbles, and for that reason finds things it was not looking for.\n\nThe machine does not stumble. It does exactly what it was told, and precisely because of that its drawings sometimes look more surprised than the people who wrote the code.\n\nThe conversation took place at a distance, through a screen, in a year when everyone was learning to speak to faces made of light.",
-  "plot": true,
+  "plot": false,
   "watch": [
    "https://www.youtube.com/watch?v=7g78e_P9RMY",
    "watch the conversation"
   ]
  },
  "JANINA_LOH": {
+    "vis": "snake",
   "t": "janina loh",
   "s": "conversation · ∞",
   "b": "Two movements, she said, came out of the end of the twentieth century: one wants to perfect the human being, the other wants to overcome it. Between them stands an older question.\n\nGilgamesh went looking for a way not to die and found a plant that makes the old young again. On the way home he bathed in a spring, and a snake carried the plant off and shed its skin.\n\nThe conversation goes from the snake to the machine and back, and asks who would still be there to be perfected.",
@@ -1629,10 +1631,11 @@
   "blang": "de"
  },
  "TORSTEN_ENSSLIN": {
+    "vis": "field",
   "t": "torsten enßlin",
   "s": "conversation · ∞ · and an evening talk at the eclipse residency, 2026",
   "b": "How do you make a picture of something nobody can see, from data that is incomplete and full of noise? Information field theory answers with probability. It does not reconstruct the sky; it reconstructs what the sky most likely is, and how certain one may be about it.\n\nIn the conversation the method turns round and looks at its observer. A mind, too, builds its world from far too little data, and fills the gaps with what it expects.\n\nHis simulated agents, which talk to one another until they deceive themselves, wrote the text of another film made here.",
-  "denoise": true,
+  "denoise": false,
   "book": [
    "=Was die Maschine hörte, und was gesagt wurde",
    "#Zwei Tonspuren aus einem Zoom-Gespräch, jede von einer Spracherkennung abgehört, die nur die eigene Stimme kennt. Wo sie sich verhört hat, steht ihr Wort durchgestrichen neben dem gesagten. Alles andere ist, wie sie es aufschrieb.",
@@ -1902,6 +1905,7 @@
   "blang": "de"
  },
  "ZOE_HATZIYANNAKI": {
+    "vis": "drive",
   "t": "zoe hatziyannaki",
   "s": "conversation · Athens · November 2021",
   "b": "A Wednesday in Athens, a conversation about what comes after the end.\n\nThere are images of a world that keeps running when no one is looking: electric dreams, information that outlives the people who sent it. Outside, the city was full of things that had already ended and were still standing, and full of people walking past them as if that were normal. It is.",
@@ -2080,18 +2084,21 @@
   "clockl": "read it as a loop"
  },
  "ALBRECHT_BEUTELSPACHER": {
+    "vis": "tableau",
   "t": "albrecht beutelspacher",
   "s": "conversation · ∞",
   "b": "A mathematician who built a museum in which one is allowed to touch the numbers.\n\nThe conversation was about secrets: how to write a message that only the right person can read, and what it means that almost every cipher can be broken, given enough time. Time, it turns out, is the real key.\n\nThis page is written in a code. It will open if one waits.",
   "cipher": true
  },
  "WILLI_XYLANDER": {
+    "vis": "sole",
   "t": "willi xylander",
   "s": "conversation · April 2022",
   "b": "Under a single footstep in a forest live more animals than anyone would care to count: mites, springtails, worms that have never been given a name. He has spent his life with them.\n\nThe conversation asked who we are, measured against the soil: a species that imagines itself at the centre and is carried, every day, by creatures it cannot see and does not thank.",
-  "mites": true
+  "mites": false
  },
  "ROSA_MENKMAN": {
+    "vis": "resolve",
   "t": "rosa menkman",
   "s": "talk · eclipse residency · summer 2026",
   "b": "She spoke about the visible and the invisible, about glitches and ghosts: the moment a technology stops hiding and shows what it actually is.\n\nA resolution is a decision about what may be seen. Everything it leaves out does not disappear; it goes on existing just below the threshold, waiting for a fault to let it through.\n\nFor a residency built around an eclipse, which shows the sun by covering it, there was no better way to begin.",
