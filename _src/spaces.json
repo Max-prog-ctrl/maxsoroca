@@ -114,6 +114,7 @@
   "drift2": "In the marshes a ferryman took anyone across for one coin, and nobody ever saw him take the coin. The river keeps count, people said. In the year the storks left early he refused a woman and told her she had already crossed. She stood on the bank a long time, then went home. Her neighbours swore she had not been out all day. When she came in, the little needle on the wall clicked twice."
  },
  "COCOONS": {
+    "wide": [22],
   "s": "ΦΆΚΕΛΟΙ ΤΗΣ ΖΩΉΣ",
   "b": "Life begins where something is wrapped. A membrane around a cell, an atmosphere around a planet: an inside appears, and only an inside can be lived in.\n\nThe later shells are built by states, and they are built to be seen from outside. From a window of the Palace of the Parliament in Bucharest the boulevard below runs straight towards the haze, as if the city had been drawn with a ruler. In Tbilisi the Ministry of Highway Construction, finished in 1975, stacks its offices crosswise like bridges over a road that is not there; since 2007 a bank has lived in it. In Dushanbe new palaces with turrets rise behind an old Soviet star. In Kryvyi Rih the city follows a seam of iron ore for more than a hundred kilometres, so that it is long rather than large.\n\nKaji-Say on the southern shore of Issyk-Kul was founded in 1947 for brown coal. Uranium was then taken out of the ash of that coal, and prisoners were sent to dig. Today you look through an empty window frame at the blocks that remained, with red mountains behind them.\n\nThe hill from which one sees Marzahn was made, too. Between 1981 and 1991 the Ahrensfelder Berge served as a dump for building rubble, so that one of the largest new estates in Europe is now looked at from a heap of its own leftovers.\n\nFrom outside every shell looks like the next one. Behind each window someone has hung their own curtain, collected porcelain, let pipe smoke settle in the wallpaper until the room smells of one person only. In the evening the lights go on one after another, and for a moment the façade shows who is home.",
   "img": [
@@ -2280,6 +2281,7 @@
   "dmode": "circle"
  },
  "OGYGIA": {
+    "wide": [0],
   "s": "Ὠγυγίη - Ομφαλός της θάλασσας",
   "b": "...found them inside. They lit a big fire on the barbecue, which spread all over the island, burning cedar, hemlock and thuja.\n\nThere she is: singing with her beautiful voice and weaving with the golden shuttle on the loom. Around the cave was a dense forest of poplars, alders and fragrant cypresses. Birds were sitting on the branches with their wings spread out: Hawks, owls and long-tailed terns that spent the day at sea.\n\nAnd up ahead, a rich and fertile vineyard, laden with grapes, surrounded the deep cave. Four fountains in a row, one on each side, and yet each of them pours its gurgling water somewhere else. On either side, soft meadows with wild violets and wild celery...",
   "img": [
@@ -2401,6 +2403,7 @@
   "dmode": "v"
  },
  "YAZD": {
+    "wide": [1, 11],
   "t": "MAZDAYASNA",
   "s": "ZOROASTRISM • BEHDIN",
   "b": "In Yazd a fire has been burning in a temple for about fifteen hundred years, it is said. It was carried from place to place when the believers had to flee, and it has never gone out.\n\nZoroastrianism is among the oldest of the living religions. Its god is Ahura Mazda, the wise lord, and his adversary is Angra Mainyu. One branch, long extinct, placed something above both: Zurvan, time, and in particular Zurvan Akarana, time without limit, from which light and darkness were born as twins. In the material world, the Zurvanites believed, that infinite time appears only in a finite form, as the time that passes.\n\nOutside the city stand two hills with round walls on top, the Towers of Silence. Until a few decades ago the dead were laid out there, so that neither earth nor fire would be defiled, and the vultures took what was left of them. Today the towers are empty, and the wind goes through.",

@@ -1414,9 +1414,10 @@
   ]
  },
  "PASEWALK": {
+    "scan": "img/pasewalk/hall.bin", "inst": {"src": "img/pasewalk/hall.jpg", "cls": "nat scn"},
   "t": "pasewalk",
   "s": "28 days later or sleepwalking into history · short · 2026 · Pasewalk, Reg.-Bez. Stettin",
-  "cr": "made by: Max Soroca\nfilmed: 10 December 2026\nafter: Bernhard Horstmann »Hitler in Pasewalk«|Ernst Weiß »Der Augenzeuge«\nlanguage: English|German subtitles",
+  "cr": "made by: Max Soroca\nafter: Bernhard Horstmann »Hitler in Pasewalk«, Ernst Weiß »Der Augenzeuge«",
   "b": "In October 1918 a corporal of the Bavarian army was brought to the military hospital in Pasewalk, blind. Gas, the army said. The psychiatrist on duty, Edmund Forster, saw something else: hysteria, a darkness that came from within. Whether he put the man into a trance, whether he told him that he alone could see again because Germany needed him, no one can say. The file is lost. What is known is that the blind man got up and saw, and that on the day the war was lost he buried his face in the pillow, wept, and decided to become a politician. He wrote this himself.\n\nForster knew what he had treated. In 1933 he passed his notes to German writers in exile in Paris. In the same year, after a campaign of denunciation, he shot himself. Ernst Weiß, himself a doctor, turned the notes into a novel, »Der Augenzeuge«. When the German army entered Paris in 1940, Weiß killed himself. The book appeared in 1963. Historians today say that neither the hysteria nor the hypnosis can be proven, and that nothing was decided here. This may be true. The town does not argue.\n\nA cemetery gate, an open-air pool closed for the winter, a linden tree said to be the tree. It has nothing to say. On a concrete wall a painted gate imitates a ruin, and a stone woman by the river looks away. The station hall, scanned into points of light, will not hold together. Something entered a man here, or something left him. Beside the railway the fields remain indifferent, as fields have always been to the darkness of men.",
   "img": [
    "img/pasewalk/01",
@@ -1477,7 +1478,8 @@
   "b": "After death, it is said in Haiti, the spirit goes under the water. It stays there for a year and a day, in a place that is more spring than grave. Then the living call it back up and give it a clay jar to live in, so that it can be spoken to.\n\nThe film takes its name from that ceremony, and from the chapter in which Maya Deren described it. It begins where another story ended: on the 25th of August 1983, in a hotel room where an old man had been waiting for a younger one. It asks what becomes of someone who was never entirely there, once the year and the day are over.\n\nSome of it rests in a folder next to a sea of negative energy, which is how one physicist once described the vacuum. Most of it is still under the water.",
   "sink": true,
   "inst": {
-   "src": "img/retirer/govi.png"
+   "src": "img/retirer/govi.png",
+      "cls": "plt"
   },
   "cr": "after: Maya Deren, »Divine Horsemen«\nmade by: {ghost}"
  },
@@ -1487,8 +1489,8 @@
   "b": "Somewhere there was a first time. A hand did something that no drive had asked for and no instinct had prepared: it imagined a thing that was not yet there, and then made it. The search for that moment is what this film is about.\n\nWas it the chopper, a stone with one edge knocked off, about 2.6 million years ago, so that a bone could be cracked and the marrow reached? Or was it earlier, in a gesture of grief, a shell scratched with lines for no reason anyone can name, the first sound that meant something absent? Animals abstract too. The question is when an act stopped being an answer and became an invention.\n\nThe film looks for it on foot, drifting through a city without a destination and reading the layers time has left on its walls, and in a coastal town whose lower streets are already under the sea while the upper ones carry on as if nothing had happened. Every invention since has come from that first edge, including the ones that are drowning us.\n\nThe plus one is not being told yet.",
   "derive": true,
   "inst": {
-   "src": "img/chopper/taf.jpg",
-   "cls": "inv"
+   "src": "img/chopper/taf_b.jpg",
+   "cls": "inv plt"
   },
   "cr": "made by: {ghost}\nplus one: —"
  },
@@ -1499,7 +1501,7 @@
   "anita": true,
   "inst": {
    "src": "img/anita/sheet.jpg",
-   "cls": "inv"
+   "cls": "inv plt"
   },
   "cr": "made by: {ghost}"
  },
@@ -2857,6 +2859,7 @@
   ]
  },
  "THE_OBSERVER_EFFECT [wip]": {
+    "cr": "made by: Max Soroca, Antonina Kępińska, Yasmin Ben Saleh, Jiří Vyskočil\nvoices: Claude", "gap": ["img/toe/05.jpg", "img/toe/02.jpg", "img/toe/01.jpg", "img/toe/03.jpg", "img/toe/04.jpg"], "inst": {"src": "img/toe/05.jpg", "cls": "nat gap"},
   "t": "the observer effect",
   "s": "essay film and installation · work in progress",
   "b": "It is told that a boy in a sanatorium village in Lower Silesia watched films through a gap in the roof of the cinema. He never saw the whole screen, only the part that the gap allowed, and he made the rest up. Later he made films himself.\n\nIn a story by Borges, a man lies on his back in a cellar, looks at the nineteenth step of a staircase and sees a point that contains all other points. He cannot tell what he saw, cannot keep it, and in the end he doubts that he saw it at all, and forgets.\n\nOn 12 August 2026, on a hill in Upper Lusatia, a choir sang while the moon moved in front of the sun. The material of that day is the material of this film: a procession, a quarry, red light on stone, a figure in a hood. It is cut, coloured and changed, and the people who cut it are the observers, and part of what is reconstructed.\n\nA mind could blink up out of noise for a moment, with memories of a life it never lived, and fall apart again. A physicist calls that a Boltzmann brain. The film calls it the moon.",
