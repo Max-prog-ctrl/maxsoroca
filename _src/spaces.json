@@ -1970,20 +1970,8 @@
  "BEOGRAD": {
   "s": "Београд•ALBA GRECA",
   "b": "White city, the name says. In the Middle Ages the Latin documents called it Alba Graeca, the Greek white one; before that it was Singidunum, a Celtic name that the Romans kept.\n\nIt stands where the Sava flows into the Danube, and whoever wanted to go from one empire into the next had to pass here. It is said that the city has been fought over more than a hundred times and razed to the ground more than forty. Each time it was built again in the same place, as if the place were the point and the city only its current form.\n\nIn 1999 bombs hit the general staff building on Kneza Miloša. For years it stood open in the middle of the city, its floors visible like the pages of a cut book.",
-  "img": [
-   "img/beograd/02",
-   "img/beograd/07",
-   "img/beograd/19",
-   "img/beograd/10",
-   "img/beograd/05",
-   "img/beograd/13",
-   "img/beograd/21",
-   "img/beograd/18",
-   "img/beograd/12",
-   "img/beograd/23",
-   "img/beograd/22",
-   "img/beograd/24"
-  ],
+  "wide": [2, 11],
+    "img": ["img/beograd/02", "img/beograd/07", "img/beograd/p10", "img/beograd/19", "img/beograd/10", "img/beograd/05", "img/beograd/13", "img/beograd/21", "img/beograd/18", "img/beograd/12", "img/beograd/23", "img/beograd/22", "img/beograd/p15", "img/beograd/24"],
   "th": "_t.jpg",
   "drift": "A man fished from the bridge where the two rivers meet, every morning, and never caught anything. He said he was fishing in the third river, the one under the other two. One spring he stayed at home for a long time. When he came back, the first thing he pulled out was a hotel key with a room number on it, from a hotel that had not been built yet.",
   "dmode": "circle"
